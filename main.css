@@ -1,0 +1,517 @@
+/* =====================================================
+   GLOBAL RESET & VARIABLES
+===================================================== */
+:root {
+  --primary: #667eea;
+  --secondary: #764ba2;
+  --dark: #0f172a;
+  --dark-soft: #1e293b;
+  --light: #f8fafc;
+  --text: #334155;
+  --muted: #64748b;
+  --radius-lg: 25px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+.navbar {
+  background: #fff;
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+.navbar-brand i {
+  margin-right: 6px;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin: 0 10px;
+  color: var(--text);
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+.account-btn {
+  border-radius: 30px;
+  padding: 8px 18px;
+}
+
+/* =====================================================
+   HERO + CAROUSEL
+===================================================== */
+.hero-wrapper {
+  position: relative;
+  margin-top: 85px;
+}
+
+.hero-fixed-image {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 35%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-fixed-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-inner img {
+  height: 90vh;
+  object-fit: cover;
+}
+
+.carousel-caption-custom {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: #fff;
+  max-width: 550px;
+  z-index: 3;
+}
+
+.carousel-caption-custom h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.carousel-caption-custom p {
+  font-size: 1.1rem;
+  margin: 15px 0 25px;
+}
+
+.animate-btn {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* =====================================================
+   SECTIONS GLOBAL
+===================================================== */
+section {
+  padding: 90px 0;
+}
+
+.section-title h2 {
+  font-weight: 700;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.badge-section,
+.badge-about {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+
+/* =====================================================
+   ABOUT & MISSION
+===================================================== */
+.about-section {
+  background: #f8fafc;
+}
+
+.about-carousel-img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.carousel-text {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: var(--radius-sm);
+}
+
+.about-content h2 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.about-list li {
+  margin-bottom: 10px;
+}
+
+.about-list i {
+  color: var(--primary);
+  margin-right: 8px;
+}
+
+/* =====================================================
+   AMBITIONS
+===================================================== */
+.ambition-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.ambition-card:hover {
+  transform: translateY(-8px);
+}
+
+.ambition-image img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.ambition-footer {
+  padding: 25px;
+}
+
+.ambition-footer h4 {
+  font-weight: 600;
+}
+
+/* =====================================================
+   DOMAINS / SERVICES
+===================================================== */
+.domains-section {
+  background: #fff;
+}
+
+.domains-filters {
+  text-align: center;
+}
+
+.filter-btn {
+  border: none;
+  background: #e2e8f0;
+  padding: 8px 20px;
+  border-radius: 30px;
+  margin: 5px;
+  font-size: 0.9rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff;
+}
+
+.domain-card-modern,
+.service-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.domain-card-modern:hover,
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+.domain-card-modern .icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+.service-icon {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+/* =====================================================
+   NEWS
+===================================================== */
+.news-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.news-card img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.news-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.news-btn {
+  color: #fff;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* =====================================================
+   PROJECTS
+===================================================== */
+.project-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.project-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.project-status {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: var(--secondary);
+}
+
+/* =====================================================
+   VISION
+===================================================== */
+.vision-images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.vision-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.vision-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.vision-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+/* =====================================================
+   FAQ
+===================================================== */
+.faq-item {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 15px 0;
+}
+
+.faq-question {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+/* =====================================================
+   WHY CHOOSE US
+===================================================== */
+.choose-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.icon-box {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin: 0 auto 15px;
+  color: #fff;
+}
+
+.icon-box.blue { background: #3b82f6; }
+.icon-box.purple { background: #8b5cf6; }
+.icon-box.green { background: #22c55e; }
+.icon-box.orange { background: #f97316; }
+.icon-box.cyan { background: #06b6d4; }
+.icon-box.red { background: #ef4444; }
+
+/* =====================================================
+   TESTIMONIALS
+===================================================== */
+.testimonials-section {
+  background: #f8fafc;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: var(--radius-lg);
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.client {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.client img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+/* =====================================================
+   BACK TO TOP
+===================================================== */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: #fff;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+.footer-modern {
+  background: linear-gradient(135deg, var(--dark), var(--dark-soft));
+  color: #e5e7eb;
+  padding: 70px 0 30px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+@media (max-width: 992px) {
+  .hero-fixed-image { display: none; }
+  .carousel-caption-custom h1 { font-size: 2.2rem; }
+  .footer-top { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 576px) {
+  section { padding: 70px 0; }
+  .footer-top { grid-template-columns: 1fr; text-align: center; }
+  .vision-images { grid-template-columns: 1fr; }
+}

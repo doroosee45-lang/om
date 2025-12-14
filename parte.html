@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Omedev Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* ===============================
+   SECTION PARTNER – GLOBAL
+================================ */
+      /* ===============================
+   GLOBAL
+================================ */
+/* ===============================
+   GLOBAL
+================================ */
+.partner-section {
+  background: linear-gradient(135deg, #f4f6fb, #eef1f7);
+  font-family: "Poppins", sans-serif;
+}
+
+.partner-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.partner-title i {
+  color: #6c63ff;
+  margin-right: 10px;
+}
+
+.partner-subtitle {
+  color: #6b7280;
+  font-size: 1.05rem;
+  margin-top: 10px;
+}
+
+/* ===============================
+   GLASS CARD
+================================ */
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ===============================
+   CAROUSEL
+================================ */
+.partner-carousel img {
+  height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.65), transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  color: #fff;
+}
+
+.carousel-overlay h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.carousel-overlay p {
+  font-size: .95rem;
+  opacity: .9;
+}
+
+/* ===============================
+   FORM
+================================ */
+.partner-form {
+  border-radius: 24px;
+}
+
+.form-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.form-title i {
+  color: #6c63ff;
+  margin-right: 8px;
+}
+
+/* ===============================
+   INPUTS WITH ICON
+================================ */
+.form-group {
+  position: relative;
+}
+
+.icon-input i {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #6c63ff;
+  font-size: 1rem;
+}
+
+.icon-input input,
+.icon-input select,
+.icon-input textarea {
+  width: 100%;
+  padding: 14px 15px 14px 45px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  font-size: .95rem;
+  transition: all .3s ease;
+}
+
+.icon-input textarea {
+  resize: none;
+}
+
+.icon-input input:focus,
+.icon-input select:focus,
+.icon-input textarea:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+/* ===============================
+   PARTNERSHIP BUTTONS
+================================ */
+.partner-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.option-btn {
+  cursor: pointer;
+  padding: 18px;
+  border-radius: 18px;
+  background: #fff;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: all .3s ease;
+}
+
+.option-btn i {
+  font-size: 1.6rem;
+  color: #6c63ff;
+}
+
+.option-btn span {
+  font-size: .95rem;
+  color: #1f2937;
+}
+
+.option-btn input {
+  display: none;
+}
+
+.option-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+/* SELECTED */
+.option-btn:has(input:checked) {
+  background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  box-shadow: 0 15px 35px rgba(108,99,255,.4);
+}
+
+.option-btn:has(input:checked) i,
+.option-btn:has(input:checked) span {
+  color: #fff;
+}
+
+/* ===============================
+   UPLOAD CARD
+================================ */
+.upload-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 2px dashed #c7d2fe;
+  color: #4f46e5;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all .3s ease;
+}
+
+.upload-card i {
+  font-size: 1.4rem;
+}
+
+.upload-card:hover {
+  background: rgba(99,102,241,.08);
+  border-color: #4f46e5;
+}
+
+/* ===============================
+   CHECKBOX CONDITIONS
+================================ */
+.form-check-label a {
+  color: #6c63ff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.form-check-label a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   SUBMIT BUTTON
+================================ */
+.btn-partner {
+  background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  color: #fff;
+  padding: 14px 40px;
+  border-radius: 50px;
+  font-weight: 600;
+  border: none;
+  transition: all .3s ease;
+}
+
+.btn-partner i {
+  margin-right: 8px;
+}
+
+.btn-partner:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(79,70,229,.4);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 991px) {
+  .partner-carousel img {
+    height: 300px;
+  }
+
+  .partner-title {
+    font-size: 2.2rem;
+  }
+}
+
+
+    </style>
+</head>
+
+
+<body>
+<section class="partner-section py-5">
+  <div class="container">
+
+    <!-- TITRE -->
+    <div class="text-center mb-5">
+      <h1 class="partner-title">
+        <i class="fa-solid fa-handshake-angle"></i> Devenir partenaire
+      </h1>
+      <p class="partner-subtitle">
+        Collaborez avec <strong>Omedev Services</strong> et développons des projets d’impact
+      </p>
+    </div>
+
+    <div class="row g-5 align-items-center">
+
+      <!-- CAROUSEL -->
+      <div class="col-lg-6">
+        <div class="partner-carousel glass-card">
+          <div id="partnerCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner rounded-4">
+
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" class="d-block w-100">
+                <div class="carousel-overlay">
+                  <h3>Partenariat stratégique</h3>
+                  <p>Construisons l’avenir digital</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="d-block w-100">
+                <div class="carousel-overlay">
+                  <h3>Innovation & Performance</h3>
+                  <p>Des solutions modernes et efficaces</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="d-block w-100">
+                <div class="carousel-overlay">
+                  <h3>Équipe & Expertise</h3>
+                  <p>Une collaboration gagnante</p>
+                </div>
+              </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#partnerCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#partnerCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULAIRE -->
+      <div class="col-lg-6">
+        <form class="partner-form glass-card shadow-lg">
+
+          <!-- SECTION 1 -->
+          <h4 class="form-title"><i class="fa-solid fa-user-tie"></i> Informations générales</h4>
+          <div class="row g-3 mt-3">
+            <div class="col-md-6">
+              <div class="form-group icon-input">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" name="fullname" placeholder="Nom complet *" required>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group icon-input">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="email" placeholder="Email professionnel *" required>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group icon-input">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" name="phone" placeholder="Téléphone">
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group icon-input">
+                <i class="fa-solid fa-globe"></i>
+                <input type="text" name="location" placeholder="Pays / Ville">
+              </div>
+            </div>
+          </div>
+
+        <!-- SECTION 2 -->
+<h4 class="form-title mt-4">
+  <i class="fa-solid fa-building"></i> Entreprise & activité
+</h4>
+
+<div class="row g-3 mt-3">
+
+  <div class="col-md-6">
+    <div class="form-group icon-input">
+      <i class="fa-solid fa-building"></i>
+      <input type="text" name="company" placeholder="Entreprise / Organisation">
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="form-group icon-input">
+      <i class="fa-solid fa-globe"></i>
+      <input type="url" name="website" placeholder="Site web">
+    </div>
+  </div>
+
+  <div class="col-12">
+    <div class="form-group icon-input">
+      <i class="fa-solid fa-layer-group"></i>
+      <select name="sector" required>
+        <option value="" disabled selected>Secteur d’activité</option>
+
+        <option value="health">🩺 Santé</option>
+        <option value="environment">🌱 Environnement</option>
+        <option value="public_company">🏛️ Entreprise publique</option>
+        <option value="education">🎓 Enseignement & Formation</option>
+        <option value="construction">🏗️ Construction & BTP</option>
+        <option value="ministry">🏛️ Ministère / Institution</option>
+        <option value="mining">⛏️ Mine & Ressources naturelles</option>
+        <option value="energy">⚡ Énergie</option>
+        <option value="transport">🚛 Transport & Logistique</option>
+        <option value="agriculture">🌾 Agriculture</option>
+        <option value="finance">💰 Banque & Finance</option>
+        <option value="other">📦 Autre</option>
+
+      </select>
+    </div>
+  </div>
+
+</div>
+
+
+  <!-- SECTION 3 : TYPE DE PARTENARIAT -->
+<h4 class="form-title mt-4">
+  <i class="fa-solid fa-handshake"></i> Type de partenariat
+</h4>
+
+<div class="partner-options partner-buttons">
+
+  <label class="option-btn">
+    <input type="checkbox" name="partnership_type[]" value="development">
+    <i class="fa-solid fa-code"></i>
+    <span>Développement Web & Applications</span>
+  </label>
+
+  <label class="option-btn">
+    <input type="checkbox" name="partnership_type[]" value="design">
+    <i class="fa-solid fa-paintbrush"></i>
+    <span>Design UI / UX</span>
+  </label>
+
+  <label class="option-btn">
+    <input type="checkbox" name="partnership_type[]" value="marketing">
+    <i class="fa-solid fa-bullhorn"></i>
+    <span>Marketing Digital</span>
+  </label>
+
+  <label class="option-btn">
+    <input type="checkbox" name="partnership_type[]" value="it_cloud">
+    <i class="fa-solid fa-server"></i>
+    <span>IT, Cloud & Hébergement</span>
+  </label>
+
+</div>
+
+
+</div>
+
+          <!-- SECTION 4 -->
+          <h4 class="form-title mt-4"><i class="fa-solid fa-chart-line"></i> Détails</h4>
+          <div class="row g-3 mt-3">
+            <div class="col-md-6">
+              <div class="form-group icon-input">
+                <i class="fa-solid fa-clock"></i>
+                <select name="duration">
+                  <option disabled selected>Durée estimée</option>
+                  <option>1 – 3 mois</option>
+                  <option>3 – 6 mois</option>
+                  <option>6 – 12 mois</option>
+                  <option>Long terme</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group icon-input">
+                <i class="fa-solid fa-euro-sign"></i>
+                <select name="budget">
+                  <option disabled selected>Budget estimé</option>
+                  <option>&lt; 1 000 €</option>
+                  <option>1 000 – 5 000 €</option>
+                  <option>5 000 – 10 000 €</option>
+                  <option>+ 10 000 €</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group icon-input textarea">
+                <i class="fa-solid fa-comment-dots"></i>
+                <textarea name="message" rows="4" placeholder="Décrivez votre projet"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- SECTION 5 -->
+          <h4 class="form-title mt-4"><i class="fa-solid fa-paperclip"></i> Documents</h4>
+          <label class="upload-card">
+            <i class="fa-solid fa-file-arrow-up"></i>
+            <span>Document (PDF, DOC)</span>
+            <input type="file" name="document" accept=".pdf,.doc,.docx" hidden>
+          </label>
+
+          <h4 class="form-title mt-4"><i class="fa-solid fa-image"></i> Logo entreprise</h4>
+          <label class="upload-card">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Logo (PNG, JPG)</span>
+            <input type="file" name="logo" accept="image/*" hidden>
+          </label>
+
+          <!-- CONDITIONS -->
+          <div class="form-check mt-4">
+            <input class="form-check-input" type="checkbox" required>
+            <label class="form-check-label">
+              J’accepte les <a href="#">conditions générales</a>
+            </label>
+          </div>
+
+          <div class="text-center mt-4">
+            <button class="btn btn-partner">
+              <i class="fa-solid fa-paper-plane"></i> Envoyer la demande
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script>
+  const logoInput = document.getElementById("logoInput");
+  const logoPreview = document.getElementById("logoPreview");
+  const logoImage = document.getElementById("logoImage");
+
+  logoInput.addEventListener("change", () => {
+    const file = logoInput.files[0];
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+      alert("Veuillez sélectionner une image valide");
+      logoInput.value = "";
+      return;
+    }
+
+    const reader = new FileReader();
+    reader.onload = e => {
+      logoImage.src = e.target.result;
+      logoPreview.classList.remove("d-none");
+    };
+    reader.readAsDataURL(file);
+  });
+
+  const sectorSelect = document.querySelector('select[name="sector"]');
+  const sectorIcon = sectorSelect.closest('.icon-input').querySelector('i');
+
+  const icons = {
+    health: 'fa-heart-pulse',
+    environment: 'fa-leaf',
+    public_company: 'fa-building-columns',
+    education: 'fa-graduation-cap',
+    construction: 'fa-helmet-safety',
+    ministry: 'fa-landmark',
+    mining: 'fa-mountain',
+    energy: 'fa-bolt',
+    transport: 'fa-truck-fast',
+    agriculture: 'fa-seedling',
+    finance: 'fa-coins',
+    other: 'fa-box'
+  };
+
+  sectorSelect.addEventListener('change', () => {
+    sectorIcon.className = `fa-solid ${icons[sectorSelect.value]}`;
+  });
+</script>
+
+
+</body>
+
+</html>

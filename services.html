@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Omedev Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  </style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="Style.css">
+  <link rel="stylesheet" href="services.css">
+
+  
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+    <div class="container">
+
+      <!-- LOGO -->
+      <a class="navbar-brand text-primary" href="index.html">
+        <i class="fa-solid fa-code"></i> Omedev
+      </a>
+
+      <!-- TOGGLER -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- MENU -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Services</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+
+          <!-- COMPTE -->
+          
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero-wrapper">
+    <!-- IMAGE FIXE À DROITE -->
+    <div class="hero-fixed-image">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Image fixe">
+    </div>
+
+    <!-- CAROUSEL -->
+    <div id="carouselHero" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+          <img
+            src="https://img.freepik.com/photos-gratuite/vue-cote-aras-ecarlate-vue-pres-tete-ara-ecarlate_488145-3540.jpg?semt=ais_user_personalization&w=1400&q=80"
+            class="d-block w-100" alt="">
+          <div class="carousel-caption-custom">
+            <h1 class="animate-title">Solutions Digitales Modernes</h1>
+            <p class="animate-text">Nous créons des sites et applications performants</p>
+            <a href="#" class="btn btn-light rounded-pill px-4 animate-btn">Découvrir</a>
+          </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" class="d-block w-100" alt="">
+          <div class="carousel-caption-custom">
+            <h1 class="animate-title">Design Créatif & UX</h1>
+            <p class="animate-text">Une expérience utilisateur fluide et moderne</p>
+            <a href="#" class="btn btn-light rounded-pill px-4 animate-btn">Nos services</a>
+          </div>
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="d-block w-100" alt="">
+          <div class="carousel-caption-custom">
+            <h1 class="animate-title">Votre Succès, Notre Mission</h1>
+            <p class="animate-text">Des solutions adaptées à vos besoins</p>
+            <a href="#" class="btn btn-light rounded-pill px-4 animate-btn">Commencer</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- CONTROLS -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- IMAGE GAUCHE : CAROUSEL -->
+        <!-- CAROUSEL -->
+      <div class="col-lg-6">
+        <div id="aboutCarousel" class="carousel slide about-carousel" data-bs-ride="carousel">
+
+          <div class="carousel-inner rounded-4 shadow-lg">
+
+            <!-- SLIDE 1 -->
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+                class="d-block w-100 about-carousel-img" alt="Collaboration">
+
+              <div class="carousel-text">
+                <h3>Collaboration & Partenariat</h3>
+                <p>Construisons ensemble des solutions digitales durables</p>
+              </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                class="d-block w-100 about-carousel-img" alt="Innovation">
+
+              <div class="carousel-text">
+                <h3>Innovation & Technologie</h3>
+                <p>Des outils modernes pour des performances élevées</p>
+              </div>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+                class="d-block w-100 about-carousel-img" alt="Expertise">
+
+              <div class="carousel-text">
+                <h3>Expertise & Savoir-faire</h3>
+                <p>Une équipe qualifiée au service de vos projets</p>
+              </div>
+            </div>
+
+          </div>
+
+            <!-- CONTROLS -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+        </div>
+
+
+        <!-- TEXTE DROITE -->
+
+
+        <!--apropos de-->
+        <div class="col-lg-6">
+          <div class="about-content">
+            <span class="badge-about">À propos de nous</span>
+            <h2>Nous créons des expériences digitales innovantes</h2>
+            <p>
+              Omedev Services est une entreprise spécialisée dans la digitalisation et les solutions innovantes numériques. Nous sommes dédiés à aider les entreprises à réussir leur transformation numérique et à atteindre leurs objectifs de croissance et de développement. Notre équipe d'experts est composée de professionnels expérimentés dans les domaines de la technologie, du marketing et de la gestion de projet.
+
+            </p>
+
+            <ul class="about-list">
+              <li><i class="fa-solid fa-check"></i> Design moderne & UX optimisé</li>
+              <li><i class="fa-solid fa-check"></i> Technologies fiables & évolutives</li>
+              <li><i class="fa-solid fa-check"></i> Accompagnement professionnel</li>
+            </ul>
+
+            <a href="#" class="btn btn-primary rounded-pill px-4 py-2">
+              En savoir plus
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!--Notre mission-->
+
+
+
+  <section id="mission" class="about-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- TEXTE GAUCHE -->
+        <div class="col-lg-6 order-2 order-lg-1">
+          <div class="about-content">
+            <span class="badge-about">Notre mission</span>
+
+            <h2>Accompagner votre croissance digitale</h2>
+
+            <p>
+              Notre mission est d’aider les entreprises à exploiter pleinement
+              le potentiel du numérique grâce à des solutions fiables,
+              évolutives et centrées sur l’utilisateur.
+            </p>
+
+            <ul class="about-list">
+              <li><i class="fa-solid fa-check"></i> Solutions digitales sur mesure</li>
+              <li><i class="fa-solid fa-check"></i> Performance & sécurité</li>
+              <li><i class="fa-solid fa-check"></i> Suivi et accompagnement continu</li>
+            </ul>
+
+            <a href="#" class="btn btn-primary rounded-pill px-4 py-2">
+              Découvrir notre mission
+            </a>
+          </div>
+        </div>
+
+        <!-- IMAGE DROITE : CAROUSEL -->
+        <div class="col-lg-6 order-1 order-lg-2">
+          <div id="missionCarousel" class="carousel slide carousel-fade about-carousel" data-bs-ride="carousel"
+            data-bs-interval="4000">
+
+            <div class="carousel-inner rounded-4 shadow-lg">
+
+            <!-- SLIDE 1 -->
+            <div class="carousel-item active">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+                class="d-block w-100 about-carousel-img" alt="Collaboration">
+
+              <div class="carousel-text">
+                <h3>Collaboration & Partenariat</h3>
+                <p>Construisons ensemble des solutions digitales durables</p>
+              </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                class="d-block w-100 about-carousel-img" alt="Innovation">
+
+              <div class="carousel-text">
+                <h3>Innovation & Technologie</h3>
+                <p>Des outils modernes pour des performances élevées</p>
+              </div>
+            </div>
+
+            <!-- SLIDE 3 -->
+            <div class="carousel-item">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+                class="d-block w-100 about-carousel-img" alt="Expertise">
+
+              <div class="carousel-text">
+                <h3>Expertise & Savoir-faire</h3>
+                <p>Une équipe qualifiée au service de vos projets</p>
+              </div>
+            </div>
+
+            <!-- CONTROLS -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#missionCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#missionCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+<!--section services -->
+<section id="services" class="services-section">
+  <div class="container">
+
+    <h2 class="section-title" data-aos="fade-up">Nos services numériques</h2>
+    <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Des solutions innovantes pour accélérer votre transformation digitale
+    </p>
+
+    <div class="services-grid">
+
+      <!-- CARD 1 -->
+      <div class="service-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h4>Conseil & stratégie numérique</h4>
+          <ul>
+            <li>Analyse des besoins</li>
+            <li>Vision et stratégie digitale</li>
+            <li>Plan de transformation numérique</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-code"></i>
+          <h4>Développement de solutions</h4>
+          <ul>
+            <li>Applications web & mobiles</li>
+            <li>E-commerce & marketing digital</li>
+            <li>Logiciels personnalisés</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-robot"></i>
+          <h4>Intégration de technologies</h4>
+          <ul>
+            <li>Intelligence artificielle</li>
+            <li>IoT & systèmes connectés</li>
+            <li>Cloud computing</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="service-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1581091870627-3b3c1b8f2e38" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-chalkboard-user"></i>
+          <h4>Formation & accompagnement</h4>
+          <ul>
+            <li>Formation des équipes</li>
+            <li>Accompagnement projet</li>
+            <li>Support & maintenance</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h4>Gestion de projet numérique</h4>
+          <ul>
+            Pilotage de projets digitaux
+            Coordination des équipes
+            Suivi budgets & délais
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-chart-line"></i>
+          <h4>Data & Business Intelligence</h4>
+          <ul>
+            Analyse de données
+            Dashboards & reporting
+            Aide à la décision
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="service-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h4>Sécurité numérique</h4>
+          <ul>
+            Analyse des risques <br>
+            Solutions de cybersécurité, <br>
+            Formation sécurité
+          </ul>
+        </div>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4" alt="">
+        <div class="service-content">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <h4>E-commerce & marketing</h4>
+          <ul>
+            Plateformes e-commerce, Stratégies marketing digital, Publicité en ligne
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="process" class="process-section">
+  <div class="container">
+
+    <!-- PROCESS GRID --><section id="process" class="process-section">
+  <!-- Background -->
+  <div class="process-bg"></div>
+
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="badge-section">Processus</span>
+      <h2>Notre méthodologie</h2>
+      <p>Une approche structurée pour garantir votre succès digital</p>
+    </div>
+
+    <div class="timeline">
+
+      <!-- Ligne animée -->
+      <span class="timeline-line"></span>
+
+      <!-- STEP 1 -->
+      <div class="timeline-item left" data-aos="fade-right">
+        <div class="timeline-card glass">
+          <div class="icon blue">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+          </div>
+          <h4>Analyse des besoins</h4>
+          <p>
+            Rencontre client, analyse des systèmes existants et
+            élaboration du cahier des charges.
+          </p>
+          <div class="counter" data-target="100">0</div>
+          <span class="counter-label">% compréhension</span>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="timeline-item right" data-aos="fade-left">
+        <div class="timeline-card glass">
+          <div class="icon purple">
+            <i class="fa-solid fa-pen-ruler"></i>
+          </div>
+          <h4>Conception & développement</h4>
+          <p>
+            Conception UX/UI, développement des solutions
+            et validation technique.
+          </p>
+          <div class="counter" data-target="250">0</div>
+          <span class="counter-label">heures de dev</span>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="timeline-item left" data-aos="fade-right">
+        <div class="timeline-card glass">
+          <div class="icon green">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <h4>Mise en œuvre</h4>
+          <p>
+            Déploiement, formation des équipes
+            et support technique.
+          </p>
+          <div class="counter" data-target="48">0</div>
+          <span class="counter-label">heures déploiement</span>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="timeline-item right" data-aos="fade-left">
+        <div class="timeline-card glass">
+          <div class="icon orange">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h4>Suivi & amélioration</h4>
+          <p>
+            Analyse des performances,
+            optimisation continue et évolutions.
+          </p>
+          <div class="counter" data-target="95">0</div>
+          <span class="counter-label">% satisfaction</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!--technologie -->
+
+<section id="technologies" class="tech-section">
+  <div class="container">
+
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="badge-section">Technologies</span>
+      <h2>Nos technologies</h2>
+      <p>
+        Nous utilisons les technologies les plus récentes pour concevoir
+        des solutions performantes, sécurisées et évolutives.
+      </p>
+    </div>
+
+    <div class="tech-grid">
+
+      <!-- CARD -->
+      <div class="tech-card" data-aos="zoom-in">
+        <div class="tech-icon blue">
+          <i class="fa-brands fa-java"></i>
+        </div>
+        <h4>Plateformes de développement</h4>
+        <p>
+          Java, Python, Ruby, JavaScript pour des applications robustes
+          et évolutives.
+        </p>
+      </div>
+
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="tech-icon purple">
+          <i class="fa-solid fa-diagram-project"></i>
+        </div>
+        <h4>Gestion de projet</h4>
+        <p>
+          Jira, Trello, Asana pour une organisation agile
+          et un suivi efficace.
+        </p>
+      </div>
+
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="tech-icon green">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <h4>Sécurité numérique</h4>
+        <p>
+          Pare-feu, antivirus, protection des données
+          et audits de sécurité.
+        </p>
+      </div>
+
+      <div class="tech-card" data-aos="zoom-in">
+        <div class="tech-icon orange">
+          <i class="fa-brands fa-wordpress"></i>
+        </div>
+        <h4>CMS & gestion de contenu</h4>
+        <p>
+          WordPress, Drupal, Joomla pour des sites
+          flexibles et administrables.
+        </p>
+      </div>
+
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="tech-icon cyan">
+          <i class="fa-solid fa-users-gear"></i>
+        </div>
+        <h4>CRM & relation client</h4>
+        <p>
+          Salesforce, HubSpot pour optimiser la relation client
+          et la performance commerciale.
+        </p>
+      </div>
+ <!-- FRONTEND -->
+      <div class="tech-card" data-aos="zoom-in">
+        <div class="tech-icon blue">
+          <i class="fa-brands fa-html5"></i>
+        </div>
+        <h4>Frontend</h4>
+        <p>
+          HTML5, CSS3, JavaScript, React pour des interfaces modernes,
+          rapides et interactives.
+        </p>
+      </div>
+
+      <!-- BACKEND -->
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="tech-icon green">
+          <i class="fa-brands fa-node-js"></i>
+        </div>
+        <h4>Backend</h4>
+        <p>
+          Node.js, Express.js et PHP pour des APIs robustes
+          et des systèmes performants.
+        </p>
+      </div>
+
+      <!-- DATABASE -->
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="tech-icon cyan">
+          <i class="fa-solid fa-database"></i>
+        </div>
+        <h4>Base de données</h4>
+        <p>
+          MongoDB pour la gestion des données,
+          la performance et la scalabilité.
+        </p>
+      </div>
+
+      <!-- ENVIRONMENT -->
+      <div class="tech-card" data-aos="zoom-in">
+        <div class="tech-icon orange">
+          <i class="fa-solid fa-server"></i>
+        </div>
+        <h4>Environnement & outils</h4>
+        <p>
+          XAMPP pour le développement local
+          et la gestion des serveurs.
+        </p>
+      </div>
+
+      <!-- FRAMEWORKS -->
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="tech-icon purple">
+          <i class="fa-brands fa-bootstrap"></i>
+        </div>
+        <h4>Frameworks UI</h4>
+        <p>
+          Bootstrap pour des interfaces responsives,
+          modernes et rapides à développer.
+        </p>
+      </div>
+
+      <!-- FULL STACK -->
+      <div class="tech-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="tech-icon blue">
+          <i class="fa-solid fa-layer-group"></i>
+        </div>
+        <h4>Full Stack</h4>
+        <p>
+          Stack complète : React, Node.js, Express,
+          MongoDB pour des applications complètes.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+  <!--Actualité-->
+  <section class="news-section">
+    <div class="container">
+
+      <!-- TITRE -->
+      <div class="section-title text-center mb-5">
+        <span class="badge-section">Actualités</span>
+        <h2>Nos dernières actualités</h2>
+        <p>Découvrez nos projets et nouveautés récentes</p>
+      </div>
+
+      <!-- GRID -->
+      <div class="row g-4">
+
+        <!-- CARD -->
+        <div class="col-lg-6">
+          <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="">
+            <div class="news-overlay">
+              <span class="news-date">12 Déc 2025</span>
+              <h4>Transformation digitale</h4>
+              <p>
+                Accompagnement des entreprises vers des solutions numériques modernes
+                et performantes.
+              </p>
+              <a href="#" class="news-btn">Lire plus</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="col-lg-6">
+          <div class="news-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+            <div class="news-overlay">
+              <span class="news-date">05 Déc 2025</span>
+              <h4>Nouveaux projets IT</h4>
+              <p>
+                Lancement de nouvelles plateformes innovantes pour nos partenaires.
+              </p>
+              <a href="#" class="news-btn">Lire plus</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+<section id="about-text" class="modern-text-section">
+  <div class="container">
+
+    <div class="text-wrapper" data-aos="fade-up">
+      <span class="text-badge">À propos</span>
+
+      <h2>
+        Construire des solutions numériques
+        <span>durables et innovantes</span>
+      </h2>
+
+      <p class="lead-text">
+        Chez <strong>Omedev Services</strong>, nous accompagnons les entreprises
+        dans leur transformation digitale en proposant des solutions
+        modernes, sécurisées et parfaitement adaptées à leurs besoins.
+      </p>
+
+      <p>
+        Notre approche repose sur une compréhension approfondie de vos enjeux,
+        une expertise technique avancée et une méthodologie agile orientée
+        résultats. Chaque projet est conçu pour générer un impact réel
+        et mesurable.
+      </p>
+
+      <p>
+        De la stratégie à la mise en production, nous collaborons étroitement
+        avec nos partenaires pour créer des expériences digitales
+        performantes et évolutives.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+  <button id="backToTop" aria-label="Retour en haut">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <footer class="footer-modern">
+    <div class="container">
+
+      <!-- TOP -->
+      <div class="footer-top">
+        <div class="footer-col">
+          <h3 class="footer-logo">
+            <i class="fa-solid fa-cubes"></i> OMEDEV
+          </h3>
+          <p>
+            Nous accompagnons les entreprises dans leur transformation digitale,
+            communication et solutions IT innovantes.
+          </p>
+
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-discord"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Nos services</h4>
+          <ul>
+            <li><a href="#">Digitalisation</a></li>
+            <li><a href="#">Développement Web</a></li>
+            <li><a href="#">Applications Mobile</a></li>
+            <li><a href="#">Cloud & IT</a></li>
+            <li><a href="#">Communication</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Liens utiles</h4>
+          <ul>
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Nos experts</a></li>
+            <li><a href="#">Actualités</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Recevez nos dernières actualités</p>
+
+          <form class="newsletter">
+            <input type="email" placeholder="Votre email">
+            <button>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <div class="footer-contact">
+            <p><i class="fa-solid fa-location-dot"></i> Tunisie</p>
+            <p><i class="fa-solid fa-phone"></i> +216 00 000 000</p>
+            <p><i class="fa-solid fa-envelope"></i> contact@omedev.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM -->
+      <div class="footer-bottom">
+        <p>© 2025 OMEDEV. Tous droits réservés.</p>
+        <div class="footer-links">
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">CGU</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
